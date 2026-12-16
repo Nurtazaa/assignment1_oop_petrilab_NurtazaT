@@ -22,10 +22,10 @@ Run the tests:
 ![UML Class Diagram](docs/classes.png)
 
 ### Test Suite Output (`PetriTests`)
-![PetriTests Output](docs/screenshots/tests_output.png)
+![PetriTests Output](docs/screenshots/PetriTests_results.png)
 
 ### Simulation Output (`Main`)
-![Main Simulation Output](docs/screenshots/main_output.png)
+![Main Simulation Output](docs/screenshots/Main_results.png)
 
 ## 4. Reflection Questions
 
